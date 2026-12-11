@@ -16,7 +16,7 @@ ClickPipes for MySQL can detect schema changes in the source tables and, in some
 | Schema Change Type                                                                  | Behaviour                             |
 | ----------------------------------------------------------------------------------- | ------------------------------------- |
 | Adding a new column (`ALTER TABLE ADD COLUMN ...`)                                  | Propagated automatically. The new columns will be populated for all rows replicated after the schema change                                                                         |
-| Adding a new column with a default value (`ALTER TABLE ADD COLUMN ... DEFAULT ...`) | Propagated automatically. The new columns will be populated for all rows replicated after the schema change, but existing rows won't show the default value without a [table resync](/integrations/clickpipes/mysql/table-resync) |
+| Adding a new column with a default value (`ALTER TABLE ADD COLUMN ... DEFAULT ...`) | Propagated automatically. The new columns will be populated for all rows replicated after the schema change, but existing rows won't show the default value without a [table resync](/integrations/clickpipes/mysql/resync#resync-specific-tables) |
 | Dropping an existing column (`ALTER TABLE DROP COLUMN ...`)                         | Detected, but **not** propagated. The dropped columns will be populated with `NULL` for all rows replicated after the schema change                                                                |
 
 <Note>
@@ -34,4 +34,4 @@ MySQL versions older than [8.0.1](https://dev.mysql.com/blog-archive/more-metada
   - `ALTER TABLE MODIFY COLUMN ... AFTER ...` / `FIRST`
   - `ALTER TABLE CHANGE COLUMN ... AFTER ...` / `FIRST`
 
-If you hit this error, you will need to [resync the affected table](/integrations/clickpipes/mysql/table-resync).
+If you hit this error, you will need to [resync the affected table](/integrations/clickpipes/mysql/resync#resync-specific-tables).

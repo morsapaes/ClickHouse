@@ -54,7 +54,6 @@
             "integrations/clickpipes/postgres/add-table",
             "integrations/clickpipes/postgres/pause-and-resume",
             "integrations/clickpipes/postgres/remove-table",
-            "integrations/clickpipes/postgres/table-resync",
             "integrations/clickpipes/postgres/resync",
             "integrations/clickpipes/postgres/controlling-sync",
             "integrations/clickpipes/postgres/scaling"
@@ -124,7 +123,6 @@
             "integrations/clickpipes/mysql/add-table",
             "integrations/clickpipes/mysql/pause-and-resume",
             "integrations/clickpipes/mysql/remove-table",
-            "integrations/clickpipes/mysql/table-resync",
             "integrations/clickpipes/mysql/resync",
             "integrations/clickpipes/mysql/controlling-sync",
             "integrations/clickpipes/mysql/scaling"
@@ -159,7 +157,6 @@
             "integrations/clickpipes/mongodb/add-table",
             "integrations/clickpipes/mongodb/remove-table",
             "integrations/clickpipes/mongodb/pause-and-resume",
-            "integrations/clickpipes/mongodb/table-resync",
             "integrations/clickpipes/mongodb/resync",
             "integrations/clickpipes/mongodb/controlling-sync",
             "integrations/clickpipes/mongodb/scaling"

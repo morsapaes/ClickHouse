@@ -3986,7 +3986,11 @@
   },
   {
     "source": "/integrations/clickpipes/mongodb/table_resync",
-    "destination": "/integrations/clickpipes/mongodb/table-resync"
+    "destination": "/integrations/clickpipes/mongodb/resync#resync-specific-tables"
+  },
+  {
+    "source": "/integrations/clickpipes/mongodb/table-resync",
+    "destination": "/integrations/clickpipes/mongodb/resync#resync-specific-tables"
   },
   {
     "source": "/integrations/clickpipes/mysql/add_table",
@@ -4018,7 +4022,11 @@
   },
   {
     "source": "/integrations/clickpipes/mysql/table_resync",
-    "destination": "/integrations/clickpipes/mysql/table-resync"
+    "destination": "/integrations/clickpipes/mysql/resync#resync-specific-tables"
+  },
+  {
+    "source": "/integrations/clickpipes/mysql/table-resync",
+    "destination": "/integrations/clickpipes/mysql/resync#resync-specific-tables"
   },
   {
     "source": "/integrations/clickpipes/object-storage",
@@ -4086,7 +4094,11 @@
   },
   {
     "source": "/integrations/clickpipes/postgres/table_resync",
-    "destination": "/integrations/clickpipes/postgres/table-resync"
+    "destination": "/integrations/clickpipes/postgres/resync#resync-specific-tables"
+  },
+  {
+    "source": "/integrations/clickpipes/postgres/table-resync",
+    "destination": "/integrations/clickpipes/postgres/resync#resync-specific-tables"
   },
   {
     "source": "/integrations/clickpipes/pubsub",
