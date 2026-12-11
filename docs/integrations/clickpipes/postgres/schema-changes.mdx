@@ -16,7 +16,9 @@ ClickPipes for Postgres can detect schema changes in the source tables and, in s
 | Schema Change Type                                                                  | Behaviour                             |
 | ----------------------------------------------------------------------------------- | ------------------------------------- |
 | Adding a new column (`ALTER TABLE ADD COLUMN ...`)                                  | Propagated automatically once the table gets an insert/update/delete. The new columns will be populated for all rows replicated after the schema change                                                   |
-| Adding a new column with a default value (`ALTER TABLE ADD COLUMN ... DEFAULT ...`) | Propagated automatically once the table gets an insert/update/delete. The new columns will be populated for all rows replicated after the schema change, but existing rows won't show the default value without a full table refresh |
+| Adding a new column with a default value (`ALTER TABLE ADD COLUMN ... DEFAULT ...`) | Propagated automatically once the table gets an insert/update/delete. The new columns will be populated for all rows replicated after the schema change, but existing rows won't show the default value without a [table resync](/integrations/clickpipes/postgres/table-resync) |
 | Dropping an existing column (`ALTER TABLE DROP COLUMN ...`)                         | Detected, but **not** propagated. The dropped columns will be populated with `NULL` for all rows replicated after the schema change                                                                |
 
 Note that column addition will be propagated at the end of a batch's sync, which could occur after the sync interval or pull batch size is reached. More information on controlling syncs [here](/integrations/clickpipes/postgres/controlling-sync)
+
+For schema changes that aren't propagated automatically (for example, dropping a column or changing a column's data type), you can [resync the affected table](/integrations/clickpipes/postgres/table-resync) to pick up the new table structure.

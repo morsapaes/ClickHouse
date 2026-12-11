@@ -23,6 +23,10 @@ Resync involves the following operations in order:
 
 All the settings of the original ClickPipe are retained in the resync ClickPipe. The statistics of the original ClickPipe are cleared in the UI.
 
+<Tip>
+If only some tables need to be resynced, use [table-level resync](/integrations/clickpipes/mongodb/table-resync) instead. It re-runs the initial load only for the selected tables, which reduces the load on your source database and the volume of data ingested.
+</Tip>
+
 <Note>
 You can resync multiple times, however please account for the load on the source database when you resync,
 since initial load with parallel threads is involved each time.

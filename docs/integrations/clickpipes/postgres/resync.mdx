@@ -22,6 +22,10 @@ Resync involves the following operations in order:
 
 All the settings of the original ClickPipe are retained in the resync ClickPipe. The statistics of the original ClickPipe are cleared in the UI.
 
+<Tip>
+If only some tables need to be resynced, use [table-level resync](/integrations/clickpipes/postgres/table-resync) instead. It re-runs the initial load only for the selected tables, which reduces the load on your source database and the volume of data ingested.
+</Tip>
+
 ### Use cases for resyncing a ClickPipe {#use-cases-postgres-resync}
 
 Here are a few scenarios:

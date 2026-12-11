@@ -40,7 +40,8 @@ There are two main dimensions to pricing:
 The Postgres CDC connector operates in two main phases:
 
 - **Initial load / resync**: This captures a full snapshot of Postgres tables
-  and occurs when a pipe is first created or re-synced.
+  and occurs when a pipe is first created, when a pipe is re-synced, or when
+  individual tables are re-synced.
 - **Continuous Replication (CDC)**: Ongoing replication of changes—such as inserts,
   updates, deletes, and schema changes—from Postgres to ClickHouse.
 
